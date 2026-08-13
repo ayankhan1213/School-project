@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2457FF;
+  --color-primary-dark: #1B41CC;
+  --color-primary-light: #507BFF;
+  
+  --color-navy: #102044;
+  --color-navy-light: #1A3366;
+  
+  --color-soft-blue: #EEF4FF;
+  --color-soft-pink: #FFEAF3;
+  --color-soft-yellow: #FFF4D6;
+  --color-soft-purple: #F0ECFF;
+  
+  --color-accent-orange: #F6A623;
+  --color-accent-coral: #FF6B6B;
+  
+  --color-background-main: #FAFBFF;
+  --color-background-secondary: #F4F7FC;
+  --color-background-card: #FFFFFF;
+
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  --shadow-premium: 0 4px 40px -10px rgba(16, 32, 68, 0.08);
+  --shadow-premium-hover: 0 10px 50px -10px rgba(16, 32, 68, 0.12);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background-main text-navy font-sans antialiased overflow-x-hidden;
+  }
+
+  a, button, [role="button"], select, label[for], input[type="checkbox"], input[type="radio"] {
+    cursor: pointer;
+  }
+
+  input, textarea, select {
+    @apply outline-none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
