@@ -68,7 +68,7 @@ export default function Preloader() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.9, duration: 0.5 }}
           >
-            Allied School
+            Allied School (AGS)
           </motion.h1>
 
           <motion.p

@@ -21,7 +21,7 @@ const FAQS = [
   },
   {
     q: "How can parents contact the school?",
-    a: "Parents can contact us through the Parent Portal, email us at admissions@edupremium.edu, call our main office, or schedule an in-person meeting during school hours."
+    a: "Parents can contact us via our WhatsApp, email us at admissions@ags.edu.pk, or visit our campus directly. Our staff is always available to assist."
   },
   {
     q: "What are the school timings?",

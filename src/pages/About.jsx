@@ -6,7 +6,7 @@ export default function About() {
   return (
     <>
       <PageHeader 
-        title="About Allied School"
+        title="About AGS"
         subtitle="Discover our history, mission, and the core values that drive our commitment to educational excellence."
         breadcrumbs="About Us"
       />

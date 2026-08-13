@@ -73,7 +73,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-navy mb-1">Email</h4>
-                    <p className="text-gray-600 text-sm leading-relaxed">admissions@edupremium.edu</p>
+                    <p className="text-gray-600 text-sm leading-relaxed">admissions@ags.edu.pk</p>
                   </div>
                 </div>
 

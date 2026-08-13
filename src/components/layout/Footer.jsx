@@ -40,7 +40,7 @@ export default function Footer() {
                 A
               </div>
               <span className="font-bold text-2xl tracking-tight text-white">
-                Allied School
+                AGS
               </span>
             </a>
             <p className="text-gray-300 leading-relaxed max-w-sm">
@@ -110,7 +110,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3 text-gray-300">
                 <Mail className="text-primary shrink-0" size={20} />
-                <span>admissions@edupremium.edu</span>
+                <span>admissions@ags.edu.pk</span>
               </li>
             </ul>
           </div>
@@ -118,7 +118,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-gray-400 text-sm text-center md:text-left">
-            © 2026 Allied School. All Rights Reserved.
+            © 2026 AGS. All Rights Reserved.
           </p>
           <div className="flex gap-6 text-sm text-gray-400">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

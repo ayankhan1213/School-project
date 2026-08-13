@@ -10,9 +10,9 @@ const WhatsAppIcon = () => (
 export default function WhatsAppButton() {
   const [hovered, setHovered] = useState(false);
 
-  const phoneNumber = "032132810560"; // Replace with your number
+  const phoneNumber = "923332225727"; // AGS school WhatsApp
   const message = encodeURIComponent(
-    "Assalam o Alaikum! 👋\n\nI found Allied School online and I'm interested in learning more about admissions. Could you please share details about:\n\n📚 Available classes/grades\n💰 Fee structure\n📅 Admission process\n\nThank you!"
+    "Assalam o Alaikum! 👋\n\nI found AGS School online and I'm interested in learning more about admissions. Could you please share details about:\n\n📚 Available classes/grades\n💰 Fee structure\n📅 Admission process\n\nThank you!"
   );
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;

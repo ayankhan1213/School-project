@@ -64,7 +64,7 @@ export default function AboutSchool() {
             </h2>
             
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              At Allied School, we believe that education goes beyond textbooks. Our mission is to nurture intellectual curiosity, foster creativity, and develop leadership qualities in every student.
+              At AGS, we believe that education goes beyond textbooks. Our mission is to nurture intellectual curiosity, foster creativity, and develop leadership qualities in every student.
             </p>
             
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">

@@ -21,7 +21,7 @@ export default function AdmissionModal() {
     const whatsappMessage = `*New Admission Inquiry*%0A%0A*Student Name:* ${formData.studentName}%0A*Parent Name:* ${formData.parentName}%0A*Phone:* ${formData.phone}%0A*Applying for Grade:* ${formData.grade}%0A*Message:* ${formData.message}`;
     
     // Replace this number with the actual WhatsApp number of the school (with country code, e.g., 923001234567)
-    const phoneNumber = "923000000000"; 
+    const phoneNumber = "923332225727"; 
     
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
     

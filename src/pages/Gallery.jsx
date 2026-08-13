@@ -6,7 +6,7 @@ export default function Gallery() {
     <>
       <PageHeader 
         title="Photo Gallery"
-        subtitle="Explore our campus, see our students in action, and catch a glimpse of life at Allied School."
+        subtitle="Explore our campus, see our students in action, and catch a glimpse of life at AGS."
         breadcrumbs="Gallery"
       />
       <div className="pt-10 bg-background-main min-h-[60vh]">

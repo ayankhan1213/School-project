@@ -5,7 +5,7 @@ const TESTIMONIALS = [
   {
     name: "Sarah Williams",
     role: "Parent of Grade 5 Student",
-    text: "The transformation we've seen in our daughter since she joined EduPremium is incredible. Not only has she excelled academically, but her confidence has grown immensely.",
+    text: "The transformation we've seen in our daughter since she joined AGS is remarkable. The teachers are dedicated, the environment is nurturing, and the results speak for themselves.",
     img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
   },
   {

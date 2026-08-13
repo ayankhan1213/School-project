@@ -46,7 +46,7 @@ export default function Navbar() {
             A
           </div>
           <span className="font-bold text-xl tracking-tight text-navy">
-            Allied School
+            AGS
           </span>
         </a>
 
